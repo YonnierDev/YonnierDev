@@ -1,5 +1,5 @@
 # 👋 Hola, soy Yonnier Leon  
-### Desarrollador Full Stack | Backend | IA | Soporte Técnico  
+### Desarrollador Full Stack | Backend | IA | 
 
 🌐 **Portafolio:** https://yonnier-dev.vercel.app  
 🐙 **GitHub:** https://github.com/YonnierDev  
