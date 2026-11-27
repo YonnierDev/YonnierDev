@@ -1,4 +1,4 @@
-# Hola, soy Yonnier León · Hi, I'm Yonnier León
+# Yonnier León
 
 ### Desarrollador full stack · Full stack developer
 Popayán, Colombia · Portafolio / Portfolio: https://yonnier-dev.vercel.app
