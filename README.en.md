@@ -9,7 +9,7 @@ I build complete products, from the database to deployment, with attention to se
 
 **[Leer este perfil en español](README.md)**
 
-**[Portfolio](https://yonnier-dev.vercel.app)** &nbsp;&nbsp; **[LinkedIn](https://www.linkedin.com/in/yonnier-leon-984305223/)** &nbsp;&nbsp; **[yonnierleon@gmail.com](mailto:yonnierleon@gmail.com)**
+**[LinkedIn](https://www.linkedin.com/in/yonnier-leon-984305223/)** &nbsp;&nbsp; **[yonnierleon@gmail.com](mailto:yonnierleon@gmail.com)**
 
 ## Flash Factu
 
