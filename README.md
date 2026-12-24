@@ -1,53 +1,61 @@
-# Yonnier León
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/portada-es-movil.svg">
+  <img src="assets/portada-es.svg" width="100%" alt="Yonnier León, desarrollador full stack en Popayán, Colombia. Una tirilla de punto de venta imprime su stack: PostgreSQL, Node.js, React, asistente con IA por WhatsApp y Docker.">
+</picture>
+</p>
 
-### Desarrollador full stack · Full stack developer
-Popayán, Colombia · Portafolio / Portfolio: https://yonnier-dev.vercel.app
+Construyo productos completos, desde la base de datos hasta el despliegue, cuidando la seguridad, la integridad de los datos y la operación. Trabajo sobre todo con Node.js, TypeScript, React y PostgreSQL.
 
-**ES.** Construyo productos completos, desde la base de datos hasta el despliegue, cuidando la seguridad, la integridad de los datos y la operación. Trabajo sobre todo con Node.js, TypeScript, React y PostgreSQL, y uso IA donde aporta, con las reglas importantes fuera del modelo. Desarrollo con asistentes de IA para programar (contexto amplio, MCP, terminal y git asistido).
+*I build complete products, from the database to deployment.* **[Read this profile in English](README.en.md)**
 
-**EN.** I build complete products, from the database to deployment, with attention to security, data integrity and operations. I mostly work with Node.js, TypeScript, React and PostgreSQL, and I use AI where it helps, keeping the important rules outside the model. I develop with AI coding assistants (large context, MCP, terminal and assisted git).
+**[Portafolio](https://yonnier-dev.vercel.app)** &nbsp;&nbsp; **[LinkedIn](https://www.linkedin.com/in/yonnier-leon-984305223/)** &nbsp;&nbsp; **[yonnierleon@gmail.com](mailto:yonnierleon@gmail.com)**
 
----
+## Flash Factu
 
-## Proyecto destacado · Featured project
+Facturación electrónica para la DIAN, punto de venta e inventario, con un asistente que agenda citas por WhatsApp. Es una plataforma propia: diseñé y desarrollé la API, la base de datos, las colas de trabajo, los frontends, la seguridad, las pruebas y el despliegue en servidor propio.
 
-### Flash Factu: facturación electrónica, POS y asistente de WhatsApp con IA
+**[Probar la demo del POS](https://demo.flashfactu.com)** &nbsp;&nbsp; **[Ver la arquitectura](https://github.com/YonnierDev/flash-factu-showcase)** &nbsp;&nbsp; **[Visitar flashfactu.com](https://flashfactu.com)**
 
-Plataforma propia, diseñada y desarrollada de punta a punta: API, base de datos, colas de trabajo, frontends, seguridad, pruebas y despliegue en servidor propio. *A platform of my own, designed and built end to end: API, database, job queues, frontends, security, testing and self-managed deployment.*
+### La IA redacta, la base de datos decide
 
-- Facturación electrónica para la DIAN (UBL 2.1, firma XAdES-BES), punto de venta web e inventario.
-- Asistente de citas por WhatsApp: el modelo redacta, pero las reglas viven en la base de datos (confirmación en dos pasos, cupo atómico, datos de salud que nunca llegan al modelo).
-- Dinero en enteros, consecutivos con bloqueo de fila, idempotencia en cada paso y auditoría inmutable.
-- 86 pruebas de reglas de negocio, 18 de migración y 29 escenarios de conversación contra el modelo real.
-- Estado: en desarrollo activo, en proceso de habilitación ante la DIAN y en conversaciones con los primeros clientes. *Status: under active development, going through DIAN enablement and talking with the first customers.*
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/asistente-es-movil.svg">
+  <img src="assets/asistente-es.svg" width="100%" alt="Conversación de ejemplo: el cliente pide un corte, el asistente resume la cita y pide confirmación, y la base de datos solo la crea después de validar esa confirmación.">
+</picture>
+</p>
 
-Documentación y arquitectura / Documentation and architecture: **[flash-factu-showcase](https://github.com/YonnierDev/flash-factu-showcase)** · Sitio / Website: https://flashfactu.com · Demo del POS / POS demo: https://demo.flashfactu.com
+El modelo escribe los mensajes, pero no puede crear una cita por su cuenta. La confirmación en dos pasos y el cupo se controlan en la base de datos, y los datos de salud nunca llegan al modelo.
 
-*El código de Flash Factu es privado. / Flash Factu's source code is private.*
+### Decisiones que protegen el dinero y los datos
 
----
+| Riesgo | Cómo lo resuelvo |
+| :-- | :-- |
+| Errores de redondeo | El dinero se guarda en enteros |
+| Dos facturas con el mismo número | Consecutivos con bloqueo de fila |
+| Un reintento que duplica una operación | Idempotencia en cada paso |
+| Cambios sin rastro | Auditoría inmutable |
+| Facturas alteradas | XML UBL 2.1 con firma XAdES-BES |
 
-## Otros proyectos · Other projects
+Lo respaldan 86 pruebas de reglas de negocio, 18 de migración y 29 escenarios de conversación contra el modelo real.
 
-- **[Popayán Nocturna: API](https://github.com/YonnierDev/popnocturna)**: Node.js, Express y Sequelize, con JWT, verificación por correo, roles y subida de imágenes.
-- **[Popayán Nocturna: frontend](https://github.com/YonnierDev/frontendpopa)**: React 18 y Vite, con rutas protegidas, React Query y formularios validados. Demo: https://frontendpopa.vercel.app/login
-- **[Red Sentinel](https://github.com/YonnierDev/red-sentinel)**: monitoreo de red que detecta patrones de escaneo tipo Nmap y clasifica el riesgo con IA (FastAPI, Node.js, PostgreSQL).
+**Estado:** en desarrollo activo, en proceso de habilitación ante la DIAN y en conversaciones con los primeros clientes. El código es privado.
 
----
+## Otros proyectos
 
-## Tecnologías · Tech stack
+- **[Popayán Nocturna, API](https://github.com/YonnierDev/popnocturna)**: Autenticación con JWT, verificación por correo, roles y subida de imágenes. Hecho con Node.js, Express, Sequelize.
+- **[Popayán Nocturna, frontend](https://github.com/YonnierDev/frontendpopa)** ([demo](https://frontendpopa.vercel.app/login)): Rutas protegidas y formularios validados. Hecho con React 18, Vite, React Query.
+- **[Red Sentinel](https://github.com/YonnierDev/red-sentinel)**: Detecta patrones de escaneo de red tipo Nmap y clasifica el riesgo con IA. Hecho con FastAPI, Node.js, PostgreSQL.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+## Con qué trabajo
 
----
+- **Backend**: Node.js, TypeScript, Python, FastAPI, Express.
+- **Datos**: PostgreSQL, Sequelize.
+- **Frontend**: React, Vite, JavaScript.
+- **Operación**: Docker, Linux, Git.
+- **IA**: Asistentes de programación con contexto amplio, MCP, terminal y git asistido.
 
-**Contacto · Contact:** [LinkedIn](https://www.linkedin.com/in/yonnier-leon-984305223/) · yonnierleon@gmail.com
+## Hablemos
+
+Si necesitas a alguien que lleve un producto de la base de datos a producción, escríbeme a **[yonnierleon@gmail.com](mailto:yonnierleon@gmail.com)** o por **[LinkedIn](https://www.linkedin.com/in/yonnier-leon-984305223/)**.
