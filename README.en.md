@@ -17,6 +17,17 @@ Electronic invoicing for DIAN (Colombia's tax authority), point of sale and inve
 
 **[Try the POS demo](https://demo.flashfactu.com)** &nbsp;&nbsp; **[See the architecture](https://github.com/YonnierDev/flash-factu-showcase)** &nbsp;&nbsp; **[Visit flashfactu.com](https://flashfactu.com)**
 
+### An invoice is never duplicated, even if the network fails
+
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/factura-en-movil.svg">
+  <img src="assets/factura-en.svg" width="100%" alt="An invoice goes through four steps: sale at the POS, UBL 2.1 XML, XAdES-BES signature and submission to DIAN. The connection fails while sending, the step runs again and there is still only one invoice.">
+</picture>
+</p>
+
+In a real store, connections drop. Each step runs in a job queue and is idempotent, so it can run again without creating another invoice.
+
 ### The AI writes, the database decides
 
 <p>

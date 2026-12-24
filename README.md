@@ -17,6 +17,17 @@ Facturación electrónica para la DIAN, punto de venta e inventario, con un asis
 
 **[Probar la demo del POS](https://demo.flashfactu.com)** &nbsp;&nbsp; **[Ver la arquitectura](https://github.com/YonnierDev/flash-factu-showcase)** &nbsp;&nbsp; **[Visitar flashfactu.com](https://flashfactu.com)**
 
+### Una factura no se duplica aunque falle la red
+
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/factura-es-movil.svg">
+  <img src="assets/factura-es.svg" width="100%" alt="Una factura pasa por cuatro pasos: venta en el POS, XML UBL 2.1, firma XAdES-BES y envío a la DIAN. En el envío falla la conexión, el paso se repite y sigue siendo una sola factura.">
+</picture>
+</p>
+
+En una tienda real la conexión se cae. Cada paso corre en una cola de trabajo y es idempotente: se puede repetir sin crear otra factura.
+
 ### La IA redacta, la base de datos decide
 
 <p>
