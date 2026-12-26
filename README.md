@@ -13,22 +13,36 @@ Construyo productos completos, desde la base de datos hasta el despliegue, cuida
 
 ## Flash Factu
 
-Facturación electrónica para la DIAN, punto de venta e inventario, con un asistente que agenda citas por WhatsApp. Es una plataforma propia: diseñé y desarrollé la API, la base de datos, las colas de trabajo, los frontends, la seguridad, las pruebas y el despliegue en servidor propio.
+Dos productos propios para dos tipos de negocio en Colombia: los que **venden productos** y los que **atienden con cita**. Diseñé y desarrollé las API, las bases de datos, las colas de trabajo, los frontends, la seguridad, las pruebas y el despliegue en servidor propio.
+
+| | Punto de venta y facturación | Agenda por WhatsApp |
+| :-- | :-- | :-- |
+| **Para quién** | Tiendas, supertiendas y misceláneas | Salones de belleza, uñas, barberías y similares |
+| **Qué resuelve** | Cobrar rápido, controlar la caja y el inventario, y facturar | Responder a los clientes y llenar la agenda sin cruces |
+| **Cómo se usa** | En la web, desde computador, tablet o celular | El cliente escribe por WhatsApp; el dueño lo maneja desde su WhatsApp o un mini CRM web |
 
 **[Probar la demo del POS](https://demo.flashfactu.com)** &nbsp;&nbsp; **[Ver la arquitectura](https://github.com/YonnierDev/flash-factu-showcase)** &nbsp;&nbsp; **[Visitar flashfactu.com](https://flashfactu.com)**
 
-### Una factura no se duplica aunque falle la red
+### Punto de venta y facturación, para negocios que venden productos
+
+Lector de código de barras, báscula, pago combinado, cierre de caja, inventario y reportes. Se ofrece con facturación electrónica para la DIAN (facturas, notas crédito y débito) o en un plan básico, con comprobante interno, para negocios que no están obligados a facturar.
+
+**Una factura no se duplica aunque falle la red**
 
 <p>
 <picture>
   <source media="(max-width: 600px)" srcset="assets/factura-es-movil.svg">
-  <img src="assets/factura-es.svg" width="100%" alt="Una factura pasa por cuatro pasos: venta en el POS, XML UBL 2.1, firma XAdES-BES y envío a la DIAN. En el envío falla la conexión, el paso se repite y sigue siendo una sola factura.">
+  <img src="assets/factura-es.svg" width="100%" alt="Una factura pasa por cuatro pasos: venta en el POS, XML UBL 2.1, firma XAdES-EPES y envío a la DIAN. En el envío falla la conexión, el paso se repite y sigue siendo una sola factura.">
 </picture>
 </p>
 
 En una tienda real la conexión se cae. Cada paso corre en una cola de trabajo y es idempotente: se puede repetir sin crear otra factura.
 
-### La IA redacta, la base de datos decide
+### Agenda por WhatsApp, para negocios que atienden con cita
+
+Un asistente con IA responde con la información del negocio y agenda, mueve o cancela citas. Conoce **cuánto dura cada servicio** y el horario de cada profesional, así que solo ofrece espacios que de verdad están libres. Por ahora atiende solo por WhatsApp. En el mini CRM, el dueño ve los chats, la agenda y la ficha de cada cliente, y puede responder él mismo.
+
+**La IA redacta, la base de datos decide**
 
 <p>
 <picture>
@@ -47,9 +61,9 @@ El modelo escribe los mensajes, pero no puede crear una cita por su cuenta. La c
 | Dos facturas con el mismo número | Consecutivos con bloqueo de fila |
 | Un reintento que duplica una operación | Idempotencia en cada paso |
 | Cambios sin rastro | Auditoría inmutable |
-| Facturas alteradas | XML UBL 2.1 con firma XAdES-BES |
+| Facturas alteradas | XML UBL 2.1 con firma XAdES-EPES |
 
-Lo respaldan 86 pruebas de reglas de negocio, 18 de migración y 29 escenarios de conversación contra el modelo real.
+Lo respaldan más de 390 pruebas automáticas en el punto de venta y la facturación. En Agenda hay 178 de la API, más de 100 reglas de negocio en SQL y 38 escenarios de conversación contra el modelo real.
 
 **Estado:** en desarrollo activo, en proceso de habilitación ante la DIAN y en conversaciones con los primeros clientes. El código es privado.
 
